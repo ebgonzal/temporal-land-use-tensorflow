@@ -1,0 +1,7 @@
+{
+  "project_name": "temporal-land-use-tensorflow",
+  "target_year": 2024,
+  "spatial_bbox": [-58.1087, -35.9515, -57.6010, -35.6287],
+  "batch_size": 64,
+  "learning_rate": 0.001
+}
